@@ -24,4 +24,4 @@
 - [Troubleshooting](Troubleshooting)
 
 ---
-[⬇ Download](https://github.com/otazniksk/ShotLite/releases/latest) · [Changelog](https://github.com/otazniksk/ShotLite/blob/main/CHANGELOG.md) · [Issues](https://github.com/otazniksk/ShotLite/issues)
+[⬇ Download](https://github.com/otazniksk/ShotLite/releases/latest) · [Website](https://otazniksk.github.io/ShotLite/) · [Changelog](https://github.com/otazniksk/ShotLite/blob/main/CHANGELOG.md) · [Issues](https://github.com/otazniksk/ShotLite/issues)

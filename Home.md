@@ -33,6 +33,7 @@ It is free and open source (MIT). It has no telemetry or tracking and uploads no
 
 ## Links
 
+- [Project website](https://otazniksk.github.io/ShotLite/)
 - [Download the latest version](https://github.com/otazniksk/ShotLite/releases/latest)
 - [What's new (changelog)](https://github.com/otazniksk/ShotLite/blob/main/CHANGELOG.md)
 - [Report a bug or suggest a feature](https://github.com/otazniksk/ShotLite/issues)
