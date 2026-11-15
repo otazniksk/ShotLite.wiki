@@ -1,0 +1,1 @@
+ShotLite is free and open source under the [MIT License](https://github.com/otazniksk/ShotLite/blob/main/LICENSE) · [Download](https://github.com/otazniksk/ShotLite/releases/latest) · [Report a problem](https://github.com/otazniksk/ShotLite/issues)
