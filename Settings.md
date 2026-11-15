@@ -4,7 +4,8 @@ Open the settings from the tray menu → **Settings…**. Changes apply when you
 
 ## General
 
-<img src="images/settings-general.png" alt="Settings, General tab" width="540">
+<p><img src="images/settings-general.png" alt="Settings, General tab" width="540"></p>
+
 
 | Setting | What it does |
 |---|---|
@@ -18,7 +19,8 @@ Open the settings from the tray menu → **Settings…**. Changes apply when you
 
 ## Keyboard shortcuts
 
-<img src="images/settings-shortcuts.png" alt="Settings, Keyboard shortcuts tab" width="540">
+<p><img src="images/settings-shortcuts.png" alt="Settings, Keyboard shortcuts tab" width="540"></p>
+
 
 Four global shortcuts that work from any application:
 
@@ -33,7 +35,8 @@ Click a field and press the new combination. `Backspace` clears it. The checkbox
 
 ## Screenshots
 
-<img src="images/settings-screenshots.png" alt="Settings, Screenshots tab" width="540">
+<p><img src="images/settings-screenshots.png" alt="Settings, Screenshots tab" width="540"></p>
+
 
 | Setting | What it does |
 |---|---|
@@ -44,7 +47,8 @@ Click a field and press the new combination. `Backspace` clears it. The checkbox
 
 ## Video
 
-<img src="images/settings-video.png" alt="Settings, Video tab" width="540">
+<p><img src="images/settings-video.png" alt="Settings, Video tab" width="540"></p>
+
 
 | Setting | What it does |
 |---|---|
@@ -56,6 +60,7 @@ The Video tab is shown on Windows 10 version 2004 and newer, where screen record
 
 ## Server
 
-<img src="images/settings-server.png" alt="Settings, Server tab" width="540">
+<p><img src="images/settings-server.png" alt="Settings, Server tab" width="540"></p>
+
 
 Optional uploading to your own server. Step-by-step setup: [Copy, save, print and upload → Upload](Copy-Save-Print-Upload#upload-to-your-own-server).

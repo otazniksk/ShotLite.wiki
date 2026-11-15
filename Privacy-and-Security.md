@@ -39,4 +39,4 @@ Even someone who could replace the files on GitHub couldn't push a modified inst
 
 The whole source code is public under the MIT License: [github.com/otazniksk/ShotLite](https://github.com/otazniksk/ShotLite). Releases are built by GitHub Actions from the tagged source.
 
-To report a security problem privately, use [Report a vulnerability](https://github.com/otazniksk/ShotLite/security/advisories/new) on GitHub rather than a public issue.
+Found a security problem? Please [open an issue](https://github.com/otazniksk/ShotLite/issues/new). Describe what is affected, but leave out working exploit details.
